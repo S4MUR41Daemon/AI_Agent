@@ -1,0 +1,14 @@
+# Entorno y Secretos (LO MÁS IMPORTANTE)
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Python (Archivos temporales que ensucian el repo)
+_pycache_/
+*.py[cod]
+*$py.class
+
+# Otros
+.DS_Store
